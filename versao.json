@@ -1,7 +1,7 @@
 {
-  "jogo": 7,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-7.zip",
+  "jogo": 8,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-8.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Volante na tela, pedais de acelerar e freio/ré, buzina e mira com retícula ao sacar a arma."
+  "notas": "Sirenes REAIS gravadas (Longa, Rápida, Yelp, 2 Tons, Hi-Lo) com efeito Doppler e pedais de acelerador e freio que nem de carro: quanto mais fundo, mais força."
 }
