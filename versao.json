@@ -1,7 +1,7 @@
 {
-  "jogo": 4,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-4.zip",
+  "jogo": 5,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-5.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Sirene REAL gravada (toque em SIRENE: Real, Longa, Rápida, 2 Tons, Phaser), passada do policial mais natural com som de passos e imagem mais nítida."
+  "notas": "Ajustes de som e passada do policial."
 }
