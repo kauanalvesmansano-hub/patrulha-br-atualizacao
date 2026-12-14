@@ -1,7 +1,7 @@
 {
-  "jogo": 10,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-10.zip",
+  "jogo": 11,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-11.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Online muito mais leve: o parceiro se move liso, sem travadas. O jogo também se ajusta sozinho quando o celular pesa (FPS no topo da tela). Os dois precisam atualizar."
+  "notas": "Voz no online: converse com o parceiro pelo microfone (botão 🎤 MIC para silenciar). Reconecta sozinho se a internet cair, abrir menu não derruba mais a sala e o jogo ficou mais leve. Os dois precisam atualizar."
 }
