@@ -1,7 +1,7 @@
 {
-  "jogo": 2,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-2.zip",
+  "jogo": 3,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-3.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Andar mais realista, modo dupla com ocorrências compartilhadas e atualização automática."
+  "notas": "Personalize sua viatura na Garagem: cores, faixa reta/diagonal/xadrez, texto lateral, prefixo, número, rodas e película."
 }
