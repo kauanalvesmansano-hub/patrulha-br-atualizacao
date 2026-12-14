@@ -1,7 +1,7 @@
 {
-  "jogo": 6,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-6.zip",
+  "jogo": 7,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-7.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Policiais e moradores agora andam e correm com movimentos capturados de pessoas reais (mocap)."
+  "notas": "Volante na tela, pedais de acelerar e freio/ré, buzina e mira com retícula ao sacar a arma."
 }
