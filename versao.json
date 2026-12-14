@@ -1,7 +1,7 @@
 {
   "jogo": 2,
-  "zip": "https://github.com/kauanalvesmansano-hub/patrulha-br-atualizacao/releases/download/jogo-2/www.zip",
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-2.zip",
   "apkMin": 2,
-  "apk": "https://github.com/kauanalvesmansano-hub/patrulha-br-atualizacao/releases/download/apk-2/PatrulhaBR-v2.apk",
+  "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
   "notas": "Andar mais realista, modo dupla com ocorrências compartilhadas e atualização automática."
 }
