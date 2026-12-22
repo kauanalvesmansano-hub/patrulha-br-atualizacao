@@ -1,7 +1,7 @@
 {
-  "jogo": 12,
-  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-12.zip",
+  "jogo": 13,
+  "zip": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/jogo/www-13.zip",
   "apkMin": 2,
   "apk": "https://raw.githubusercontent.com/kauanalvesmansano-hub/patrulha-br-atualizacao/main/apk/PatrulhaBR.apk",
-  "notas": "Jogo bem mais liso: ajuste automático para 60 FPS (aprende o seu celular). Personagem corrigido: não fica mais de lado parado e segura a arma certo na mira."
+  "notas": "Movimento mais realista: o policial acelera, freia e inclina nas curvas, sem tranco entre andar e correr. Câmera mais suave e fim das travadas no 1º tiro, quando aparece o helicóptero e quando o jogo ajusta a qualidade."
 }
